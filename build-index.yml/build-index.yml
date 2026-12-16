@@ -1,0 +1,27 @@
+name: 重建案件索引
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'projects/**'
+      - '!projects/index.json'
+      - '!projects/*/manifest.json'
+      - '!projects/*/photos/thumbs/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install pillow
+      - run: python tools/build_index.py
+      - name: 提交索引與縮圖
+        run: |
+          git config user.name "yke-hub-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A projects
+          git diff --cached --quiet || (git commit -m "chore: 自動更新案件索引/縮圖" && git push)

@@ -1,0 +1,61 @@
+{
+  "code": "案號",
+  "name": "案名",
+  "client": "客戶",
+  "type": "epc_all",
+  "pm": "",
+  "status": "施工中",
+  "startDate": "2026-01-01",
+  "endDate": "2027-12-31",
+  "public": false,
+  "publicModules": [
+    "board",
+    "photos"
+  ],
+  "levels": [
+    "RF",
+    "3F",
+    "2F",
+    "1F",
+    "B1"
+  ],
+  "zones": [
+    "A區",
+    "B區"
+  ],
+  "systems": [
+    "電力",
+    "空調"
+  ],
+  "statusOptions": [
+    {
+      "label": "未進場",
+      "light": "gray"
+    },
+    {
+      "label": "排程待進場",
+      "light": "gray"
+    },
+    {
+      "label": "施作中",
+      "light": "amber"
+    },
+    {
+      "label": "待查驗",
+      "light": "amber"
+    },
+    {
+      "label": "介面卡關",
+      "light": "red"
+    },
+    {
+      "label": "待釐清",
+      "light": "red"
+    },
+    {
+      "label": "已完工",
+      "light": "green"
+    }
+  ],
+  "gasUrl": ""
+}

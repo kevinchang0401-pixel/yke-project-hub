@@ -1,0 +1,73 @@
+{
+  "code": "DEMO-0001",
+  "name": "【範例】XX 科技數據中心新建統包工程",
+  "client": "範例客戶",
+  "type": "datacenter",
+  "pm": "範例經理",
+  "status": "施工中",
+  "startDate": "2026-01-05",
+  "endDate": "2027-06-30",
+  "public": true,
+  "publicModules": [
+    "board",
+    "photos"
+  ],
+  "levels": [
+    "RF",
+    "4F",
+    "3F",
+    "2F",
+    "1F",
+    "B1",
+    "B2"
+  ],
+  "zones": [
+    "Data Hall",
+    "電力室",
+    "電池室",
+    "冷卻機房",
+    "發電機區",
+    "辦公/支援區"
+  ],
+  "systems": [
+    "中壓/特高壓",
+    "UPS/電池",
+    "發電機",
+    "冰水/冷卻",
+    "精密空調(CRAH)",
+    "消防(氣體/預動式)",
+    "BMS/EPMS",
+    "結構/土建"
+  ],
+  "statusOptions": [
+    {
+      "label": "未進場",
+      "light": "gray"
+    },
+    {
+      "label": "施作中",
+      "light": "amber"
+    },
+    {
+      "label": "待查驗",
+      "light": "amber"
+    },
+    {
+      "label": "Cx 測試中",
+      "light": "amber"
+    },
+    {
+      "label": "介面卡關",
+      "light": "red"
+    },
+    {
+      "label": "已完工",
+      "light": "green"
+    },
+    {
+      "label": "已移交",
+      "light": "green"
+    }
+  ],
+  "gasUrl": ""
+}

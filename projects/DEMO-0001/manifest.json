@@ -1,0 +1,126 @@
+{
+ "generatedAt": "2026-12-16T15:39:42",
+ "csv": {
+  "progress": {
+   "exists": true,
+   "rows": 31,
+   "missingCols": []
+  },
+  "diary": {
+   "exists": true,
+   "rows": 8,
+   "missingCols": []
+  },
+  "rfi": {
+   "exists": true,
+   "rows": 3,
+   "missingCols": []
+  },
+  "issues": {
+   "exists": true,
+   "rows": 3,
+   "missingCols": []
+  },
+  "schedule": {
+   "exists": true,
+   "rows": 5,
+   "missingCols": []
+  },
+  "billing": {
+   "exists": true,
+   "rows": 9,
+   "missingCols": []
+  },
+  "selfcheck": {
+   "exists": true,
+   "rows": 2,
+   "missingCols": []
+  },
+  "links": {
+   "exists": true,
+   "rows": 1,
+   "missingCols": []
+  }
+ },
+ "photos": [
+  {
+   "path": "2026-12-08_B1冷卻機房_冰水主管吊架.jpg",
+   "name": "2026-12-08_B1冷卻機房_冰水主管吊架.jpg",
+   "date": "2026-12-08",
+   "location": "B1冷卻機房",
+   "desc": "冰水主管吊架",
+   "size": 30734,
+   "thumb": "thumbs/2026-12-08_B1冷卻機房_冰水主管吊架.jpg"
+  },
+  {
+   "path": "2026-12-10_電力室_電纜架安裝.jpg",
+   "name": "2026-12-10_電力室_電纜架安裝.jpg",
+   "date": "2026-12-10",
+   "location": "電力室",
+   "desc": "電纜架安裝",
+   "size": 30461,
+   "thumb": "thumbs/2026-12-10_電力室_電纜架安裝.jpg"
+  },
+  {
+   "path": "2026-12-12_1F資料機房_地板下管路.jpg",
+   "name": "2026-12-12_1F資料機房_地板下管路.jpg",
+   "date": "2026-12-12",
+   "location": "1F資料機房",
+   "desc": "地板下管路",
+   "size": 31471,
+   "thumb": "thumbs/2026-12-12_1F資料機房_地板下管路.jpg"
+  },
+  {
+   "path": "2026-12-14_發電機區_基座鋼筋.jpg",
+   "name": "2026-12-14_發電機區_基座鋼筋.jpg",
+   "date": "2026-12-14",
+   "location": "發電機區",
+   "desc": "基座鋼筋",
+   "size": 29098,
+   "thumb": "thumbs/2026-12-14_發電機區_基座鋼筋.jpg"
+  }
+ ],
+ "docs": {
+  "01-contract": [
+   {
+    "name": "範例合約摘要.txt",
+    "path": "01-contract/範例合約摘要.txt",
+    "size": 33,
+    "modified": "2026-12-16T15:38:44.897281"
+   }
+  ],
+  "02-drawings-specs": [],
+  "03-meeting-minutes": [],
+  "04-agreements": [],
+  "05-rfi-submittal": [],
+  "06-ncr-quality": [],
+  "07-safety": [],
+  "08-schedule": [],
+  "09-billing": [],
+  "10-procurement": [],
+  "11-variation": [],
+  "12-commissioning": [],
+  "13-reports": [],
+  "14-contacts": []
+ },
+ "docLabels": {
+  "01-contract": "合約資料",
+  "02-drawings-specs": "圖面與規範",
+  "03-meeting-minutes": "會議記錄",
+  "04-agreements": "協議事項／介面",
+  "05-rfi-submittal": "RFI 與送審文件",
+  "06-ncr-quality": "品管／NCR／缺失改善",
+  "07-safety": "工安環保",
+  "08-schedule": "工程進度表",
+  "09-billing": "計價資料",
+  "10-procurement": "詢價發包",
+  "11-variation": "追加減帳",
+  "12-commissioning": "查驗與試車(Cx)",
+  "13-reports": "週報／月報／簡報",
+  "14-contacts": "聯絡資訊"
+ },
+ "health": {
+  "score": 100,
+  "issues": []
+ }
+}

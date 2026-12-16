@@ -1,0 +1,23 @@
+{
+ "generatedAt": "2026-12-16T15:39:42",
+ "projects": [
+  {
+   "code": "DEMO-0001",
+   "name": "【範例】XX 科技數據中心新建統包工程",
+   "client": "範例客戶",
+   "type": "datacenter",
+   "typeLabel": "數據中心",
+   "icon": "🖥️",
+   "status": "施工中",
+   "public": true,
+   "publicModules": [
+    "board",
+    "photos"
+   ],
+   "overall": 48.9,
+   "openIssues": 2,
+   "photos": 4,
+   "score": 100
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="theme-color" content="#0b151e"/>
+<title>YKE 工程戰情中心｜內部完整版</title>
+<link rel="icon" href="./assets/favicon.png"/><link rel="apple-touch-icon" href="./assets/icon-192.png"/>
+<link rel="manifest" href="./manifest.webmanifest"/>
+<link rel="stylesheet" href="./css/app.css?v=5.0.0"/>
+</head>
+<body class="mode-team">
+<div id="app"><aside id="side"></aside><div class="main"><header id="top"></header><main id="view"><p class="muted pad">載入中…</p></main></div></div>
+<div id="modal"></div><div id="toast"></div>
+<script>
+(function(){
+  function show(msg){var v=document.getElementById('view');if(!v||window.__HUB_OK)return;
+    v.innerHTML='<div class="empty" style="margin:20px"><h2>網站啟動失敗</h2>'+msg+'</div>';}
+  var f=location.protocol==='file:';
+  window.addEventListener('error',function(e){if(!window.__HUB_OK)show('<p><code>'+(e.message||'載入錯誤')+'</code></p>');});
+  setTimeout(function(){ if(window.__HUB_OK)return;
+    show(f?'<p><b>您是直接用雙擊開啟檔案（file://）</b>，瀏覽器會封鎖 ES 模組與資料檔讀取。請改用下列任一方式：</p><ol><li>上傳到 GitHub Pages 後用 https 網址開啟；</li><li>或在本資料夾開終端機執行 <code>python -m http.server 8000</code>，再開 <code>http://localhost:8000/team.html</code>。</li></ol>'
+     :'<p>程式檔沒有載入成功。請檢查：</p><ol><li><code>index.html</code> 必須在 Repo <b>最外層</b>（上傳的是壓縮檔「裡面的內容」，不是外面那層資料夾）；</li><li>Settings → Pages 已選 <code>main</code> / root；</li><li>必須有 <code>js/</code>、<code>css/</code>、<code>projects/</code>、<code>config/</code> 資料夾；</li><li>按 F12 → Console 看紅字訊息並回報給我。</li></ol>');
+  },4000);
+})();
+</script>
+<script>window.__HUB_MODE__='team';</script>
+<script type="module" src="./js/app.js?v=5.0.0"></script>
+</body></html>
